@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-11-28T18:42:19.144412Z",
-  "checked": 474,
-  "migrated": 4,
+  "checked_at": "2026-11-29T19:02:23.845953Z",
+  "checked": 475,
+  "migrated": 1,
   "broken": [
     {
       "id": 1,
@@ -100,32 +100,92 @@
       "archive_url": "http://web.archive.org/web/20261118024351/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
-      "id": 88,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdnhoNmlyNDk4VFk4ZEFUZWJFdHYwbHB2MEEyS2JwVWZqMUcxVjVvaEloZ1kxTklqRXEteFRMV2lTTWtLTlNXSUZzdnNaVDNfNkk5eGpxdnVWby1NN0diUjhRTWoweG9JVTBVUkZyNmszeGo1YS1CYzllTGI5SHdlQ1M4YWtTempzU3M5bXJRT0g3Wklxc3ZMZUd5WVN6RnB2bi1Iak4zSkJRYlJzUU9hajV6OWJnU2kxVXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 255,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzlBakRvVFdBNU5IQm1vWXprVUlEd1BoTU4yQl8xSmNycnVSdUQ4LUdLUnhyTnVGbE90MVRpMHY0dVN1UVVnVU5tOTVqby1QMGdmRmhWY3Z1b3NCSWo1NUNNdW1MS3dqOFEyOTJxaWliaHpJX1FWdkE0VlNwb1l2aHZGZFlBMmFDQ1o3cWpxM3hDY2R0UUVnN2FRcG83MUxtaFE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
     },
     {
-      "id": 109,
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmdraE5QbGVPcGpDU08tZjJtajRqQ2Vzb0RKeDFOazNOX0REOUNVdzJjSjdNR3gtbnd4NlA5cDByeTNFSXZDYU93M3pXczV0ZzRJWnZFTTlKNUtpcmxUZnlDalZFSVlhZWNMQ2NsbmlnQ1g1M2pTS3pXS0xBMlFxSFpyVjRETm1oQXFmMV9lSHowblJTYnVfd3hQenA2c2labVhGQzlfb1FEWUZ6SUw3Q2g2T0RjQlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 271,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTVOUExFdldHRzREVUV1UUFuSGstY1NGbGdxb3d5NGo0NkVoZnUzWnhlWU16eHEtMXhrai1MOXp6dXh5ODduQV96RU94ZjJ6bVFJWUVBbW16amE0ZTd1YTZ2My1YenNjbFV6UXc0Snk2NGlqWXl0ZkNSblhIQkxBbjBPNU9CTTlOOVBnbVZaVGhHNHJMdEh6NGZ1NnZDcEs3cm9pSFR0ekhFV0RPaWxFOTRuWWFWQ3d2Y0RuNi1ZSEF3a2M?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
     },
     {
-      "id": 127,
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdnhoNmlyNDk4VFk4ZEFUZWJFdHYwbHB2MEEyS2JwVWZqMUcxVjVvaEloZ1kxTklqRXEteFRMV2lTTWtLTlNXSUZzdnNaVDNfNkk5eGpxdnVWby1NN0diUjhRTWoweG9JVTBVUkZyNmszeGo1YS1CYzllTGI5SHdlQ1M4YWtTempzU3M5bXJRT0g3Wklxc3ZMZUd5WVN6RnB2bi1Iak4zSkJRYlJzUU9hajV6OWJnU2kxVXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 278,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcHlNdUJpQURhVWozd3R5ODd4UGU1elpSb2F3S2diclhKVEtJdnpUc1Zqb3lqU1BORG81QVRPdEdqVGhpRng1dW9zZEZpek5NSzVOWHdST3ExM3ctVjk0dkZsa21FZ1NUT1ZQem5kN18tZ0k3azVhVkxlNzVpNWRKT1M5aF9ScC1WTkJCSm00V0Q5MUZfeDRmUEFyOC16ZTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
     },
     {
-      "id": 129,
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNdl82cHN5a0oxWk9NLW5idDVvXzctYVYwem5WU3N2enVoUUtKOXFEM0V0blJ4MFVOTHY2bHlESkZCclJZaDhCZ0pSTXJ4bXRaTXpzZkl1dlBzcVdFTm03azVZM0VuRVk0T25PLWhKSFBLeVVHOERpdWhrVnF1N0tnUnlZQkRSbzFIRzZoLWhhMWFGSXcyZURZS09wWHU1SXVpR2k3SjFkSnR6VFI0blV5U1JTamU3aDNlbHJwb2QxNDhWQkpDUV8tQjZRWlhsZmc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 283,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0s2c29ZSndpNndJaHptNU0yN1ZGZW1jeUpXakV3RHpGYTR4aGNsMVRHcGQtMmVsZkR6eVJzQkQyWTVPVVZ4ZG9va3lCUGtZeGpVb2ZPV2Q0TUhxd3lwY0s1SXplRkcwVEhRczZVdnlVcTFSNVBUNVVHTDQ3akZpYklDSUtEcjFJcDIyNDBOYnM3MzdjaGxhNDJEaWZMUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
-      "archive_url": "http://web.archive.org/web/20260927121838/https://news.google.com/rss/articles/CBMizwFBVV95cUxNdl82cHN5a0oxWk9NLW5idDVvXzctYVYwem5WU3N2enVoUUtKOXFEM0V0blJ4MFVOTHY2bHlESkZCclJZaDhCZ0pSTXJ4bXRaTXpzZkl1dlBzcVdFTm03azVZM0VuRVk0T25PLWhKSFBLeVVHOERpdWhrVnF1N0tnUnlZQkRSbzFIRzZoLWhhMWFGSXcyZURZS09wWHU1SXVpR2k3SjFkSnR6VFI0blV5U1JTamU3aDNlbHJwb2QxNDhWQkpDUV8tQjZRWlhsZmc?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "archive_url": null
     },
     {
-      "id": 148,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTFsekdzQlIzNmFZZXJ0Y2s0amk2WGtfWndjRE1DVUktTEJWb2FPSXNNWVlKU0hvTzJmeVdTQkdsQmVTQXZQRHhtUEJ0Y2xNd2NvekpBSWRnVDVUbmp6dVhtTEdQVGRvLVpuRkdwb3dfQXF2RGl4dUw3Si1odzYxYnNFMmViV0F6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 290,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX0s2c29ZSndpNndJaHptNU0yN1ZGZW1jeUpXakV3RHpGYTR4aGNsMVRHcGQtMmVsZkR6eVJzQkQyWTVPVVZ4ZG9va3lCUGtZeGpVb2ZPV2Q0TUhxd3lwY0s1SXplRkcwVEhRczZVdnlVcTFSNVBUNVVHTDQ3akZpYklDSUtEcjFJcDIyNDBOYnM3MzdjaGxhNDJEaWZMUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 291,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWHJxc0wtdWFOVDRrb1VtVkFISTNqazcyNEowVExGanBQbDlqTGViY1N0WDRscWpvZ3J4ellhTGY1a3dBTURsMjlWejZqenNOUG1lSXgtMW1aM2xVblRub2E3Szc3UnpJUUtiLWpscUM4T2lydHc2WHIyZjNjYmI0V1VBRDFLM2tG?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 293,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3J0Y1dHeXlINmxTR3FfRlR5dWtOUTYtWGpoRk52Njg1OVQ2ZG1URHFkZ1psWVVlazBRTnQzLWtKUVlnVF82UGVBSWNqS21QbkFKbkdiZTEyaHdUZXFxYktUTUNyS0tYNVVwbkJmYVVqNXdSTW83UXdGR1l5eTlSMmR3eVBXQy1oZGN4RzdNXzBYdEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 311,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeEVWV3RLclliVE9DVW8tMDdJc05Ba1UxUlpvcXlyZVVYbW9nY3NzQU4wRUV6YkZiSnJmTDkzOFBMc1dNamZSVW9KV19nODlReV8xR05BaDdRVVh5Q29GVFJ4dnNKSVg4MDU4bTFsU2dETDNFMFpwdS05VFVZRW1DSUdvZjJDVUpPMFAxZTJRTGl3bGltaFJVc1d4RlA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 315,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcHFXWUJLdzN4a0lOd0lEYmF6eDZwUXpFYVVCeEJneGRtcF9Fd0loRXY0eTBabGFYUDBwdjlxZ0o0WS01bTFaNHZMNkR5RUJxaUo1dFBMTTM0a2RLakpLSm1CeHZJTkZ3SWo0VUI5LUdrNXUxYVlEX3RrcUl4MjFPWEx0NUlyQmwzaFlPbzJ0VXFiUE04SjdqaTBKeHV2bkRheWFlcmVWTFlOcUhKLW81ZHdWWTNXQ0FFZGc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 325,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXlVdWR0N0FqZ1oyUWozZFpHaVMyVWtLcHR4aXdpbGFWcXRTM2J4eHRKUUp3MEdFbHZmZ29ZRlJYSF80NzJ3d2NnT2VWeDdNeTNMUUFpVkoxTmctaHZ3S2Jxa1hjdTlFZ3IwQmJGY3RMUmNqQTJsODJ1bGJqRWdZamNLYVYxYzV3amJ1UG0tVkJDS010N1JRbldvMkE4T3FUVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 341,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYnJyNVNXNXE2bVpPYWhLMzdydGsza240bmhucTdMeUhtc2RNbVI5akdpRmtnSkFhSEtZRWtqeDRqSldyX21pdlctRHFQY29ldWYydnBtNk93VmlmWS1oanNVR2dVVUJvWm9WRGsxQmlSb0Qya2M4ZzdYUEhJMnMxdTBmZ1hxZ3RCai1BOGxtVlhqYjJoRWdCS2VKUjA2ZkNvX3VYUXNLVEViS3hGRllXNklvQ2EzU1lFYXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 376,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnRhRnF2bUdHWFdhaFFtWl93NHk5LTQ5SnF0U3Q4dFk0c3U4cjNnc2R2MDRVUjQwM0lWMUdXUnhHbTFHU0lsMXZBYW56ZXFaUk13eGZ5Njc4UGpTdnhnOHpnaV9VMU9IRUdqQ2N1V0M1TEhwMHBQemFHdUhuOXhXdjZTNEJHM1hn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 395,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkswWmRtTjhwZU5QYWJ6NlljOTdmaVREUW5YNlZFandkY3YyQ3F4Y3JFYWdSM2dYaWRkbDQtOXpZTXV3YTkzT3NfQmNmbGlqbF9vU2ZNWXpORHVUcTRRU3JydFdkVXZfZWdoLWxSQnlsZExNOHZyVUQwaVcyaFFBUDlNNllRMTllVS1BeHc0bTBuUGh4enVFZ1FSVmhscVNjY0EyNVZ2eEVtdWx0NjJGX0NXQzY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 396,
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSkswWmRtTjhwZU5QYWJ6NlljOTdmaVREUW5YNlZFandkY3YyQ3F4Y3JFYWdSM2dYaWRkbDQtOXpZTXV3YTkzT3NfQmNmbGlqbF9vU2ZNWXpORHVUcTRRU3JydFdkVXZfZWdoLWxSQnlsZExNOHZyVUQwaVcyaFFBUDlNNllRMTllVS1BeHc0bTBuUGh4enVFZ1FSVmhscVNjY0EyNVZ2eEVtdWx0NjJGX0NXQzY?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 437,
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRy1jVmpNYlAyVnFENy1NcS1NQUZQRUpvTXoybWhvYi1ySThET1JSbWpuYXBrRTNEMWJpQndmTXA0bFA0ZktZS1BmdjMxQW5BbTJHSGlWUmR3MU5pSkZsbnhrRmphVWtOOEt3aUI3NEVJTXR1c0hWTnJQM2lOMWZiQTZLd3RfRWYzWEI4NE11QmwxOGdPMU9ja0ZHYl9mTE1XbmJEZ3A5RQ?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
     },
