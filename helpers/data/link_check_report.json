@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-08T00:20:29.302760Z",
-  "checked": 494,
-  "migrated": 0,
+  "checked_at": "2026-12-08T22:14:22.590898Z",
+  "checked": 497,
+  "migrated": 2,
   "broken": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "id": 2,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261124131405/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
+      "archive_url": "http://web.archive.org/web/20261206041234/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
     },
     {
       "id": 3,
@@ -85,61 +85,25 @@
       "id": 56,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261130163333/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing"
+      "archive_url": "http://web.archive.org/web/20261207093358/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing"
     },
     {
       "id": 57,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261130164424/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
-    },
-    {
-      "id": 123,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMFd6QmhOUnBjc21WcGQwNllxTXlOdS1GVFZmNXVqcUc1cFpPNlducmRGY00tY3dxODJKcWc5bEhKVW8yNjhoZ19mRkRZWGl3VlI1bVRSSDlmT3MwSkZzRWVCbjhpQ2FQU0dxSmhzOWJkN3hMRTBRai1OSGU2V3lBUXFPUWpraGJRUVRQX3JKanpiT0g3QmUyWndPQ1ZUN0JWc3ZhS2d2N0l1RDJnUGhTSWNVdEF6QQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 148,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTFsekdzQlIzNmFZZXJ0Y2s0amk2WGtfWndjRE1DVUktTEJWb2FPSXNNWVlKU0hvTzJmeVdTQkdsQmVTQXZQRHhtUEJ0Y2xNd2NvekpBSWRnVDVUbmp6dVhtTEdQVGRvLVpuRkdwb3dfQXF2RGl4dUw3Si1odzYxYnNFMmViV0F6?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 210,
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXJTa3BBZV9SUmJWNndpaFZqbVRkNDBuWnd6UzAyOUM2NzRhY1FPLVJEaW5DUkFJdXc0OFR6R1JOeE15ZkRfZElGSHFmSWk1Vy1mNG9IeERKOER6WTNMdl9Wa2tHZHVjMXB4Y3U4aFNjUHpHa3otQ2lQRzd6d0tRYTZNcEN4ZE9CUFAtcHdCM18tcnhtUnhmMm5HMA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 376,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYnRhRnF2bUdHWFdhaFFtWl93NHk5LTQ5SnF0U3Q4dFk0c3U4cjNnc2R2MDRVUjQwM0lWMUdXUnhHbTFHU0lsMXZBYW56ZXFaUk13eGZ5Njc4UGpTdnhnOHpnaV9VMU9IRUdqQ2N1V0M1TEhwMHBQemFHdUhuOXhXdjZTNEJHM1hn?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 385,
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTl9PeWhxSEctaGRNSC1TVS1MS3lPRFlLM1lGYmhmS1NZZGk4WUFXeUdVOUZlRml6ZHhZVXVfcWFvd0lHS3JqRUZPdzdoQmdqaS0xM1JrTnluQWp0THFUVDFYX0VNX08xbUlZRGhxdVpCcjFxbTFhdWlzbWZwQXltNm9wNEczZi1PaXlqcFlwLXQ1SFdjVzlsazctZEE2Ym1yQUNFX3RvdXlhWDk1U3VWX0owTTE2Zjd5NGNaSFlsU0lvSThvWXNDVVBFd1pCUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 417,
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkpyenBma2Q4YmFWcmpIblpEQmtjSG9mSEJXeXlsRE11TkY5cldJNDBxQWdOWFZEbHBzWGxXVXpYWG1RQm10MHNKcVBuVWt3UHJjdEJWaGgxZjJJYXQtWTNma0NISXJaLThpNGZHQVZjR242ZmJVTk9rN1BjS2Y1cU5SN1VlM3B0LUhHNmJR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": "http://web.archive.org/web/20261010123315/https://news.google.com/rss/articles/CBMijgFBVV95cUxQdkpyenBma2Q4YmFWcmpIblpEQmtjSG9mSEJXeXlsRE11TkY5cldJNDBxQWdOWFZEbHBzWGxXVXpYWG1RQm10MHNKcVBuVWt3UHJjdEJWaGgxZjJJYXQtWTNma0NISXJaLThpNGZHQVZjR242ZmJVTk9rN1BjS2Y1cU5SN1VlM3B0LUhHNmJR?oc=5&hl=en-US&gl=US&ceid=US:en"
+      "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
       "id": 477,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261130164424/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
+      "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
       "id": 478,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261129002950/https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request"
+      "archive_url": "http://web.archive.org/web/20261204031953/https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request"
     },
     {
       "id": 479,
