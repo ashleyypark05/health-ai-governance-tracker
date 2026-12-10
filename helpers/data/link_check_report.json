@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-08T22:14:22.590898Z",
-  "checked": 497,
+  "checked_at": "2026-12-10T01:20:01.097438Z",
+  "checked": 503,
   "migrated": 2,
   "broken": [
     {
@@ -13,7 +13,7 @@
       "id": 2,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261206041234/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
+      "archive_url": null
     },
     {
       "id": 3,
@@ -38,6 +38,12 @@
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431",
       "status": 403,
       "archive_url": "http://web.archive.org/web/20260606015741/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431"
+    },
+    {
+      "id": 25,
+      "url": "https://legacylis.virginia.gov/cgi-bin/legp604.exe?ses=261&typ=bil&val=SB269",
+      "status": "HTTPSConnectionPool(host='legacylis.virginia.gov', port=443): Max retries exceeded with url: /cgi-bin/legp604.exe?ses=261&typ=bil&val=SB269 (Caused by ConnectTimeoutError(<HTTPSConnection(host='legacylis.virginia.gov', port=443) at 0x7da52feb1b10>, 'Connection to legacylis.virginia.gov timed out. (connect timeout=15)'))",
+      "archive_url": null
     },
     {
       "id": 26,
