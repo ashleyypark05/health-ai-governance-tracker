@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-11T04:10:53.431632Z",
-  "checked": 506,
+  "checked_at": "2026-12-12T03:58:41.410491Z",
+  "checked": 508,
   "migrated": 2,
   "broken": [
     {
@@ -26,12 +26,6 @@
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/tempo-digital-health-devices-pilot-frequently-asked-questions",
       "status": 404,
       "archive_url": "http://web.archive.org/web/20260521213713/https://www.fda.gov/medical-devices/digital-health-center-excellence/tempo-digital-health-devices-pilot-frequently-asked-questions"
-    },
-    {
-      "id": 19,
-      "url": "https://legislature.idaho.gov/sessioninfo/2026/legislation/S1297/",
-      "status": 500,
-      "archive_url": "http://web.archive.org/web/20261028184656/https://legislature.idaho.gov/sessioninfo/2026/legislation/S1297/"
     },
     {
       "id": 22,
@@ -98,12 +92,6 @@
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
-    },
-    {
-      "id": 223,
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNEVjRGQxQ21icS1GZmNPdHRTeXBPdWNOQWxHc0RiMkRWVUlMR1MyMjRhMGU3dXJtRmJsT0Mxb1FqelNFVUlZVDZiblRwRmtxMDR2NzF1RXlPVmZWeTBjT0ptNmF2N2JmOTA2VmpDS05UbzZxTzZJZ21td0lYblJod3hfQ01pZzFGX3JLVHlDTVZEV0IwNXdGN1J4enViT0twdkNPMnZVV2QtNlVnYTE3N3YzQm5nNUxvTVNfdFM3cmNWMzJnaGVYOA?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
     },
     {
       "id": 477,
