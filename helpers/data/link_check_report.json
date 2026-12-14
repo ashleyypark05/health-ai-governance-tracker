@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T02:34:37.125874Z",
+  "checked_at": "2026-12-14T02:22:25.061705Z",
   "checked": 508,
   "migrated": 0,
   "broken": [
@@ -94,6 +94,54 @@
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
+      "id": 212,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZm1ZbG9CVV8takxPaHZtbm5LbExWLThacXhGUm40VU9QN1pUVFlzNVZkbkpsWkIyNVBRTHI4a2NqSTRscWFHY1ZQTy1WZExqNmJoZ0tidTNYa0xRdEtTNHVVazBZNUhLS2dzTnFNRXptSGVhT2tjNFRVS3VfaVFiTFFKWUtVUVVt?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 239,
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUlR2Y0NOaGRHZTBibGd6SWtlRDliOTJqTm1yR3J6eHp2clZFWndPMl9oV3Q0U0hCOUZaZVplcWlWbnhidmJKX2tCeEJzZkFHQm4taWtqa3ozN2dpM0dNc3JObW5UWHJCWEhEbmNiUzhfY240N24yVFhpcldnS0ZfUjM1UG9rQmVabll2LW1zMThza3ZMUEZwLUhmdVFqWjNkeDBLODctWjNxenpoZUEtVFZJOGtiamdMLXdLSTJTNFRjR3hsbWlrdkg4RUo0UmxVRDFaVVpPVzdfbzZ5NWRTVjF3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 253,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHlQLVY3alo4UmtWVmNZM3B1YzVYZVdlY0szLVdKaUk5S0NfMFVlbTVTYTd4MDIyUC1aSHJEb1RsbFRiX0RVUktBZmNYNmMtMzNQdm9vZ1JXMFNUM3dwUDBpSEhWOURhNGJNemNtWFgwdGJtWnNvQ3lPSlN5eXk4QVBiZWFweWhOcS1LcUtkMXBNRnBSbm5Ub2RIc20zT2ZNU0dVWGNnaUsyRlQzTWdn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 343,
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYSDJrWmhhMm41TFJ6RGpzYzMtWldzaU1BR0hCXzBCbElEeVVrd0dpeGFnaW1CaHU5REh6T3J1MWFYT3BSY1hCOUZpeUdMRGdCMjZVcmR0M2dMc0VMcy1ESlBJR2hoOUlpdTJHQURUVXZRZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 348,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnRCNjZod1BNNFhUVzU4WWJfWW90VnE3VDc5Q08wQjYzTkp6M3ZBa21XQWR3Zk9HN0NBazZvWEUxZ3U2Y0JDNHBveTBZc1FqUG4zWkNEU3diXzdWTTB5NVlOY01jd0twUlYxN0g4VjNrVmNKd0oyVW9oYzFsdlRwR203dWVELVBO?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 363,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWGhKRFVTdkd1dmVadC1scmtWeGtZRlRWbHpWV3JKM3UyZVdqdW1OMFdubVkxQjhQS2tlLXJWbk5MRWxael9FbkVpSjBMemxzSExlN0o2Y1VSTTl1SUhEVTlKWW5WdEZwYkdpSmN5MFQteWxuUVFzQ0FhV2hzZlBkcTNaSzJ5T2dqUDJDWU9YZ0FaWjVLSFNpdHMtdkF3U0dSSFd4U3NPUGpPb1djNFBtNHVManltWnd1ei1QeWxFLXpWbnN3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 365,
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWnVxcElJMlZGQUltZlQ2bTN1bzFpUkhXLUFNNXZnNFpkV1FZNmg0QWNfbWtTenc3U3hVVHpNX0I2QWVpbDJCaDk0NDhFZzl3SW5PcWdsTnUwTndmVXV3S0FqX3RFbnQ2TjVvX1ppV1NFQlMxYTRMRWhhMm95aDl0VDV3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 428,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNOUlSNWN4dlhRc3l1V09mUE5jVW9zWDEwWXNFaWVMSUY5YlNQUS1VUWVOYUdrU0ZsR1B5RzU4aHVQbWhUZ29DdUw5SzNjTkg5ZnZxRkxBeW5Zc0dJaGY0QWNDc285N0FFRjRHLUVDYjBqd1dyZ0ZwUXZ1SE0tYlR6S3F4bG5lTXFiOVhQWl9oYXRjQTIwLUUwTQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
       "id": 477,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
@@ -116,6 +164,12 @@
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "status": 404,
       "archive_url": "http://web.archive.org/web/20261130025245/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+    },
+    {
+      "id": 509,
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9tOHVMcWxhbEQtZzhBNFhLNlRhV1RFNjJ3QmJTbnlOQTA0N1ZQMFBld0RBbVhiTVJFVUE3ZFdhQkFfY3UzTUR0UmVYOGJySE55UzVTMml5ZGlUYXROVDVlcVRMbS1zZDJSTU4wTjluUUhGaXczVTF5b0VRNDc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
     }
   ],
   "blocked": [
