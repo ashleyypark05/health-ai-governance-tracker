@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-15T08:18:30.171333Z",
-  "checked": 508,
-  "migrated": 0,
+  "checked_at": "2026-12-16T04:57:31.799609Z",
+  "checked": 510,
+  "migrated": 2,
   "broken": [
     {
       "id": 1,
@@ -37,7 +37,7 @@
       "id": 23,
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431",
       "status": 403,
-      "archive_url": "http://web.archive.org/web/20260606015741/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431"
+      "archive_url": null
     },
     {
       "id": 26,
@@ -94,46 +94,10 @@
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
-      "id": 103,
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04dUZ0cS1TRXBQOUJMT2lxbmdnM0JoM0tqZVRIR21wTDY4cm9YQTNOUnFkZ0t0M2JvZGlXNTBVdm5iQ2VsamFCSFFCaHRqR050eE94N21ya2prN3pDbnRRTnZQNnRFWDcwYkJpY2NPWXJZMjZsaHV3R3kxa0U5UQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 271,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTVOUExFdldHRzREVUV1UUFuSGstY1NGbGdxb3d5NGo0NkVoZnUzWnhlWU16eHEtMXhrai1MOXp6dXh5ODduQV96RU94ZjJ6bVFJWUVBbW16amE0ZTd1YTZ2My1YenNjbFV6UXc0Snk2NGlqWXl0ZkNSblhIQkxBbjBPNU9CTTlOOVBnbVZaVGhHNHJMdEh6NGZ1NnZDcEs3cm9pSFR0ekhFV0RPaWxFOTRuWWFWQ3d2Y0RuNi1ZSEF3a2M?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
-    },
-    {
-      "id": 128,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDQ0WnB3UURzYWMtOW1ZcEJZM09YdnVJRUtDX2N6bkloRXlMZ1UzUVZLUG9QYjB6SzV4ZDdMRFZlY0dqb29LM3VUakxFcWxWY0RvaUhON0JWQUppT1lNYms4cDVYajFvTGFfMDFlUW11ai1kSVhNTHdYVDV1RW1ub25ERVFUcmJR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 131,
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkhyOGR2cjliUnBfOVJ4QmRyTF9kbWI2VkJ1TFp4cXQ4bGRnaFFVdllsTFZpbm8weGRwX25NMmMzTWpsVUlDRnF0OGpTRlR2V3dKR0FmTWd1eUFSUUFTMG5ZOUc0N2NlajFzaVg3U3AwVG0xczJBMUxhcTFLd3hpdUVUWlRuZ2p3Nk45YmJPWFNRMFk1U2hiYVVYWXJTcFBTT3dxS0ptZ0ZvRVl3bkdJ?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 364,
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNelQyQlBUQWVKSEtyU1I2WHExV2NzQjJEZlZUN0hxbFViZkNYT1FLQnFDUE9ONGNkQUdIODY5VDN0SHR4TGdldjhMRjBVSnA1SHk5RkpGVnZUZTlSbjZOTnJRdjg0YXRMTGFlR2hGYXcxcHluYnVCNlQzUnRBbGNrSm1LcGFWbDY2bkp4Rl9MZFdXOTZEeC0zMk9XT1UyT2NfYWJqSUs5eUpxZ3JjT1VRTE01d0ZwQTg3bGJmSDZqT0x2SDJh?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 375,
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzl5OHVlczdydGxrX1FIUzZ0ZENaQjFYcEdjZGc1NE9wR201RkJLRDRscV8zNHN6WkEzTG5YYmhkc05qb2RwNXlRNmpzLWxBbmxkS3lUYlZmYVVDODJDSVdFOTl0Q3RwRGxXZjc1NEZCRDhVcnA5RXBaOV8yMm96QnZyZzRWT0twWGxvWkJpMU9fTmFfRnlkWGJB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": "http://web.archive.org/web/20261006181536/https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzl5OHVlczdydGxrX1FIUzZ0ZENaQjFYcEdjZGc1NE9wR201RkJLRDRscV8zNHN6WkEzTG5YYmhkc05qb2RwNXlRNmpzLWxBbmxkS3lUYlZmYVVDODJDSVdFOTl0Q3RwRGxXZjc1NEZCRDhVcnA5RXBaOV8yMm96QnZyZzRWT0twWGxvWkJpMU9fTmFfRnlkWGJB?oc=5&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "id": 377,
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzl5OHVlczdydGxrX1FIUzZ0ZENaQjFYcEdjZGc1NE9wR201RkJLRDRscV8zNHN6WkEzTG5YYmhkc05qb2RwNXlRNmpzLWxBbmxkS3lUYlZmYVVDODJDSVdFOTl0Q3RwRGxXZjc1NEZCRDhVcnA5RXBaOV8yMm96QnZyZzRWT0twWGxvWkJpMU9fTmFfRnlkWGJB?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": "http://web.archive.org/web/20261006181536/https://news.google.com/rss/articles/CBMimgFBVV95cUxOZzl5OHVlczdydGxrX1FIUzZ0ZENaQjFYcEdjZGc1NE9wR201RkJLRDRscV8zNHN6WkEzTG5YYmhkc05qb2RwNXlRNmpzLWxBbmxkS3lUYlZmYVVDODJDSVdFOTl0Q3RwRGxXZjc1NEZCRDhVcnA5RXBaOV8yMm96QnZyZzRWT0twWGxvWkJpMU9fTmFfRnlkWGJB?oc=5&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "id": 394,
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tdFZNT0hkYVZWdXQzTlA0cEhSeHFzUXVhZXp4dThuQmVrY1hSeEtJN2tlZzVvbzhuR0hUeWtIRGRteGxRSDM4NWUwXzV2VjhaUm1nY21KYmtJeVNrTURKU2Vodkw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": "http://web.archive.org/web/20261013064651/https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tdFZNT0hkYVZWdXQzTlA0cEhSeHFzUXVhZXp4dThuQmVrY1hSeEtJN2tlZzVvbzhuR0hUeWtIRGRteGxRSDM4NWUwXzV2VjhaUm1nY21KYmtJeVNrTURKU2Vodkw?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": 477,
