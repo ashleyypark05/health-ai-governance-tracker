@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-18T16:39:04.150016Z",
-  "checked": 531,
-  "migrated": 7,
+  "checked_at": "2026-12-19T15:43:06.051471Z",
+  "checked": 536,
+  "migrated": 6,
   "broken": [
     {
       "id": 1,
@@ -37,7 +37,7 @@
       "id": 23,
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431",
       "status": 403,
-      "archive_url": "http://web.archive.org/web/20260606015741/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431"
+      "archive_url": null
     },
     {
       "id": 26,
@@ -73,7 +73,7 @@
       "id": 54,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261130025245/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
+      "archive_url": "http://web.archive.org/web/20261218104040/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
     },
     {
       "id": 55,
@@ -94,14 +94,14 @@
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
-      "id": 256,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON2NTTzd4dXBUWGZOZXBZblpOTG5rcEIwVVNIUE1vZ1MyM19aZFlINFZHYW8xZVlvSW0zMVRhcGVsWDRCLVRiOGc3Z1lWb0VCNXJsemVEVVgzbHkzSjlVSTZrT3pGRXhVQlpsQkJrcF9ENVYxcXRGSGVEY1VhNUFkVmFnb1NQV0MwRXNGTUh2QWwzaHM?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 255,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzlBakRvVFdBNU5IQm1vWXprVUlEd1BoTU4yQl8xSmNycnVSdUQ4LUdLUnhyTnVGbE90MVRpMHY0dVN1UVVnVU5tOTVqby1QMGdmRmhWY3Z1b3NCSWo1NUNNdW1MS3dqOFEyOTJxaWliaHpJX1FWdkE0VlNwb1l2aHZGZFlBMmFDQ1o3cWpxM3hDY2R0UUVnN2FRcG83MUxtaFE?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
     },
     {
-      "id": 293,
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3J0Y1dHeXlINmxTR3FfRlR5dWtOUTYtWGpoRk52Njg1OVQ2ZG1URHFkZ1psWVVlazBRTnQzLWtKUVlnVF82UGVBSWNqS21QbkFKbkdiZTEyaHdUZXFxYktUTUNyS0tYNVVwbkJmYVVqNXdSTW83UXdGR1l5eTlSMmR3eVBXQy1oZGN4RzdNXzBYdEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "id": 257,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2dhemw1a203U0VVQ2VWYUlrYzFyT2R6N0tsTWU0ZktyczN3ZktEWlUxTUItb2hJelhlX0s3NFl5ZkRWVVhTZG54Y3VLYVoyQ1o1bjF4UmFKX29YdU9TemxTRUJWYXlaVFMxbTlQNVVhSGo3Mk8wU2ptb1JrNDJRY0k2TTVoZm9KMEVHN3A4Mzc5YTJwcHBCblEtcTVHeDczUUMtRzZEakF6U19aNi1nb210OEd2dw?oc=5&hl=en-US&gl=US&ceid=US:en",
       "status": 429,
       "archive_url": null
     },
@@ -127,19 +127,7 @@
       "id": 487,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261130025245/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
-    },
-    {
-      "id": 527,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1VHYThzWGlDeUpPeEVXX1pSalJtems4RlplVEZpZTUtYm9FVmpyRGhaWmhXRzhfMkEzQkkzRDhFTi1TRXNCZnJkcmFEbnc5V3Jjb3NBVEdHY3FlWW5pVHJmaFRONUthaG1QX1RoSGpodkFQaGFKeWRGbDVNaUtwSWU4NHFCT2N2bmpwOGQ0anl5a1dEaEZ1RHd2RXc1dWxYYVE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": "http://web.archive.org/web/20261012003443/https://news.google.com/rss/articles/CBMiogFBVV95cUxNd1VHYThzWGlDeUpPeEVXX1pSalJtems4RlplVEZpZTUtYm9FVmpyRGhaWmhXRzhfMkEzQkkzRDhFTi1TRXNCZnJkcmFEbnc5V3Jjb3NBVEdHY3FlWW5pVHJmaFRONUthaG1QX1RoSGpodkFQaGFKeWRGbDVNaUtwSWU4NHFCT2N2bmpwOGQ0anl5a1dEaEZ1RHd2RXc1dWxYYVE?oc=5&hl=en-US&gl=US&ceid=US:en"
-    },
-    {
-      "id": 534,
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPRW96aFVIZHlVT2lrQ3cxY3poNDFmOUphb3NUVTRWamQzM0hacDRmd3Q0Z3dxb1k5azJoMmRnVHItWE1mODVqNUlDUnhscTNTcHNRT3p1Qk5ubW1qZk4yajhSQnY0QnBtdk5fd2tsOUpQbzV0MGpSenNrdS1PNko4bUN3MVloQ3dzU05LNnM3Zk0tVi11dFZyZTFoazgxUDkxTzhjaVVaREx5ZmxfNzFSd2hXMGNBRnFJOWgtcHo0T3pEVXVCb1FqbmM2TDJud2FRelk2X1NHUjdfN0RMYWtmTmw3S1VfQVc3SjNrM0hRSUtUblVtcnBTSEV5Q3VZemxWZ2RqR1JEanZOZENUUWNZZnQ2WnJoUFAzLW5Pb3Z0WlQzT0l6MlVWNjNQS2V5SHM?oc=5",
-      "status": 429,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261218104040/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
     }
   ],
   "blocked": [
