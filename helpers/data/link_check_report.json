@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-19T15:43:06.051471Z",
-  "checked": 536,
-  "migrated": 6,
+  "checked_at": "2026-12-20T15:59:44.407377Z",
+  "checked": 538,
+  "migrated": 2,
   "broken": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "id": 2,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261214051414/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
+      "archive_url": "http://web.archive.org/web/20261219074610/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
     },
     {
       "id": 3,
@@ -37,7 +37,7 @@
       "id": 23,
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431",
       "status": 403,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20260606015741/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB2431"
     },
     {
       "id": 26,
@@ -50,6 +50,12 @@
       "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1806&GAID=17&GA=103&DocTypeID=HB",
       "status": "HTTPSConnectionPool(host='www.ilga.gov', port=443): Max retries exceeded with url: /Legislation/BillStatus?DocNum=1806&GAID=17&GA=103&DocTypeID=HB (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))",
       "archive_url": null
+    },
+    {
+      "id": 30,
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+      "status": "HTTPSConnectionPool(host='capitol.texas.gov', port=443): Max retries exceeded with url: /BillLookup/History.aspx?LegSess=89R&Bill=HB149 (Caused by NewConnectionError(\"HTTPSConnection(host='capitol.texas.gov', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "archive_url": "http://web.archive.org/web/20261215134143/https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149"
     },
     {
       "id": 31,
@@ -94,18 +100,6 @@
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
-      "id": 255,
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzlBakRvVFdBNU5IQm1vWXprVUlEd1BoTU4yQl8xSmNycnVSdUQ4LUdLUnhyTnVGbE90MVRpMHY0dVN1UVVnVU5tOTVqby1QMGdmRmhWY3Z1b3NCSWo1NUNNdW1MS3dqOFEyOTJxaWliaHpJX1FWdkE0VlNwb1l2aHZGZFlBMmFDQ1o3cWpxM3hDY2R0UUVnN2FRcG83MUxtaFE?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 257,
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2dhemw1a203U0VVQ2VWYUlrYzFyT2R6N0tsTWU0ZktyczN3ZktEWlUxTUItb2hJelhlX0s3NFl5ZkRWVVhTZG54Y3VLYVoyQ1o1bjF4UmFKX29YdU9TemxTRUJWYXlaVFMxbTlQNVVhSGo3Mk8wU2ptb1JrNDJRY0k2TTVoZm9KMEVHN3A4Mzc5YTJwcHBCblEtcTVHeDczUUMtRzZEakF6U19aNi1nb210OEd2dw?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
       "id": 477,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
@@ -115,7 +109,7 @@
       "id": 478,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261212150516/https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request"
+      "archive_url": null
     },
     {
       "id": 479,
