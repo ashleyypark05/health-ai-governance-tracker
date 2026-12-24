@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-23T17:48:26.122693Z",
+  "checked_at": "2026-12-24T17:35:01.005412Z",
   "checked": 547,
-  "migrated": 1,
+  "migrated": 0,
   "broken": [
     {
       "id": 1,
@@ -13,19 +13,19 @@
       "id": 2,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261219193154/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
     },
     {
       "id": 3,
       "url": "https://www.fda.gov/about-fda/artificial-intelligence-drug-development/guiding-principles-good-ai-practice-drug-development",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261216185301/https://www.fda.gov/about-fda/artificial-intelligence-drug-development/guiding-principles-good-ai-practice-drug-development"
     },
     {
       "id": 4,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/tempo-digital-health-devices-pilot-frequently-asked-questions",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20260521213713/https://www.fda.gov/medical-devices/digital-health-center-excellence/tempo-digital-health-devices-pilot-frequently-asked-questions"
     },
     {
       "id": 22,
@@ -55,19 +55,19 @@
       "id": 31,
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243",
       "status": 403,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261214044740/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243"
     },
     {
       "id": 52,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/request-public-comment-measuring-and-evaluating-artificial-intelligence-enabled-medical-device",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261115211706/https://www.fda.gov/medical-devices/digital-health-center-excellence/request-public-comment-measuring-and-evaluating-artificial-intelligence-enabled-medical-device"
     },
     {
       "id": 53,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261222221201/https://www.fda.gov/medical-devices/digital-health-center-excellence/software-medical-device-samd"
     },
     {
       "id": 54,
@@ -79,55 +79,37 @@
       "id": 55,
       "url": "https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261219152811/https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
     },
     {
       "id": 56,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261207093358/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/artificial-intelligence-enabled-device-software-functions-lifecycle-management-and-marketing"
     },
     {
       "id": 57,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
-      "archive_url": null
-    },
-    {
-      "id": 85,
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbUtjYUw0QWx1Q3FrblNKZkFnRHQ4VDNRVG9idmpfY3hlOHBjYmFCUEdlSk4tX1FWMVF0cWlfUTBEN2JXV2l2LWliOG9va1k0YmVDbXRGQXlGNzdKTm1IbEhUVVl5R1N6c3hiYldWWVlMcEtYc3ZVOVpoRV9aTG5LWkROQjRvVjllNF9TWDJuaDFyZ0VlOWZxU21CWVB1RUV1NUpCRVdBeF9qNXcxTlVQTGxnZVg2YUZu?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 90,
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbDQ0WnB3UURzYWMtOW1ZcEJZM09YdnVJRUtDX2N6bkloRXlMZ1UzUVZLUG9QYjB6SzV4ZDdMRFZlY0dqb29LM3VUakxFcWxWY0RvaUhON0JWQUppT1lNYms4cDVYajFvTGFfMDFlUW11ai1kSVhNTHdYVDV1RW1ub25ERVFUcmJR?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
-    },
-    {
-      "id": 106,
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTjhJeXJvNm05ZFl3ZWlaaWdLWmFaN3dmWmxmMS1fUDNZa2lNYldpb2tyblFRdGdCMVB4V0VsR21QdGc3b2ZRYnFrb3Fta1h2bUdzbU9SczRmQXNka3d2b1VZNXUxTDdQWGZTZE9vVkhMMEFJaGx0eTg3eTg3QXZ1UG45eUxDbk5ialpWY1owdUR4MW1zMDU4dGJaYUpqQVlLYXB1NE93?oc=5&hl=en-US&gl=US&ceid=US:en",
-      "status": 429,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
       "id": 477,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
     },
     {
       "id": 478,
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261212150516/https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request"
     },
     {
       "id": 479,
       "url": "https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261219152811/https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
     },
     {
       "id": 487,
@@ -140,7 +122,7 @@
     {
       "id": 15,
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7757",
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261224125510/https://www.congress.gov/bill/119th-congress/house-bill/7757"
     }
   ]
 }
