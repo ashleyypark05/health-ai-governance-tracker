@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-24T17:35:01.005412Z",
-  "checked": 547,
-  "migrated": 0,
+  "checked_at": "2026-12-25T17:32:34.141763Z",
+  "checked": 550,
+  "migrated": 2,
   "broken": [
     {
       "id": 1,
@@ -13,7 +13,7 @@
       "id": 2,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261219193154/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/general-wellness-policy-low-risk-devices"
+      "archive_url": null
     },
     {
       "id": 3,
@@ -52,6 +52,12 @@
       "archive_url": null
     },
     {
+      "id": 30,
+      "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+      "status": "HTTPSConnectionPool(host='capitol.texas.gov', port=443): Max retries exceeded with url: /BillLookup/History.aspx?LegSess=89R&Bill=HB149 (Caused by NewConnectionError(\"HTTPSConnection(host='capitol.texas.gov', port=443): Failed to establish a new connection: [Errno 111] Connection refused\"))",
+      "archive_url": null
+    },
+    {
       "id": 31,
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243",
       "status": 403,
@@ -73,13 +79,13 @@
       "id": 54,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261220142855/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
     },
     {
       "id": 55,
       "url": "https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261219152811/https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
+      "archive_url": "http://web.archive.org/web/20261223143327/https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
     },
     {
       "id": 56,
@@ -92,6 +98,132 @@
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
+    },
+    {
+      "id": 227,
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRE5RSEdPZXRKb0ZMZGkyb043dXhYNWZuWGd6RjBvNWpMOF9NbjR0YzdDbUdVLUpTLXllaFRwWF9Uc3RjVHR0MEYtUi04bGsxdlFsbnlJUFNKcVoyZ1Zha2FVSjcwQnFkeXhhNVNNNjRpQy1ZT0ZUSVpHT1VueG95Z00zNWhacGVDa2xIcWNhMmVrekRiWDdlc1RUT08xZUs1YUEwanBOV3h4WEtVcUJKOUJieTdaUDBXOTNwbGNNZWRkX3lqUUJOaDdzM2hsYjFCU2VlalhJY285SXlUUEhzdHFGMllyODMxbVZaMERBTVdSUGNLYzh4a28zOTNhUnhBQk9nbXFfRERIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 233,
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRE5RSEdPZXRKb0ZMZGkyb043dXhYNWZuWGd6RjBvNWpMOF9NbjR0YzdDbUdVLUpTLXllaFRwWF9Uc3RjVHR0MEYtUi04bGsxdlFsbnlJUFNKcVoyZ1Zha2FVSjcwQnFkeXhhNVNNNjRpQy1ZT0ZUSVpHT1VueG95Z00zNWhacGVDa2xIcWNhMmVrekRiWDdlc1RUT08xZUs1YUEwanBOV3h4WEtVcUJKOUJieTdaUDBXOTNwbGNNZWRkX3lqUUJOaDdzM2hsYjFCU2VlalhJY285SXlUUEhzdHFGMllyODMxbVZaMERBTVdSUGNLYzh4a28zOTNhUnhBQk9nbXFfRERIUQ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 235,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcnJIak9zTFM4c1dVYXl4SXZFU3ZrWW1TWU9ScTI4MDVnMlhIYnMyMnFOTnNvczRhMURSYnlGNlNkVmJsQmVlZDFZUzY2MWxCYTFkUXN1ejhoT2w2RDl4UjYydTJHaTJ3RFg3RjJobWc1S3hDZFdnQ1lsSlNOSTBiM0pEdnlmVW0tRV9rUUdhdm92eS1jU2VRUjNUM0VxS1hCemxEN0N1SFpLOTd6?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 241,
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUlR2Y0NOaGRHZTBibGd6SWtlRDliOTJqTm1yR3J6eHp2clZFWndPMl9oV3Q0U0hCOUZaZVplcWlWbnhidmJKX2tCeEJzZkFHQm4taWtqa3ozN2dpM0dNc3JObW5UWHJCWEhEbmNiUzhfY240N24yVFhpcldnS0ZfUjM1UG9rQmVabll2LW1zMThza3ZMUEZwLUhmdVFqWjNkeDBLODctWjNxenpoZUEtVFZJOGtiamdMLXdLSTJTNFRjR3hsbWlrdkg4RUo0UmxVRDFaVVpPVzdfbzZ5NWRTVjF3?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 248,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQXzBtU0JVYy1HOFZzdzh0OUVuNTd4M19qMDlKWTJoeHJXM25Yb1JRaDVOSzNIX25uSjY3Nmh5VzRSbGdLcE5PRFpqWV8xVnNNUEUwazk2c0JRZHE0U3Rnd3ozV0ZQenlKaDZqT3AtRUc0dTlDelRLR0htWGpuRkF2dHozdjhGZTRPb3ZzdU12WENyNXpaVmh0b1VVNGFHZ3pWZE5KTGx3MzhiRW9yUzY5aGRFRGxjbnY1V0Y5b3JR?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 249,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHlQLVY3alo4UmtWVmNZM3B1YzVYZVdlY0szLVdKaUk5S0NfMFVlbTVTYTd4MDIyUC1aSHJEb1RsbFRiX0RVUktBZmNYNmMtMzNQdm9vZ1JXMFNUM3dwUDBpSEhWOURhNGJNemNtWFgwdGJtWnNvQ3lPSlN5eXk4QVBiZWFweWhOcS1LcUtkMXBNRnBSbm5Ub2RIc20zT2ZNU0dVWGNnaUsyRlQzTWdn?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 255,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQXzlBakRvVFdBNU5IQm1vWXprVUlEd1BoTU4yQl8xSmNycnVSdUQ4LUdLUnhyTnVGbE90MVRpMHY0dVN1UVVnVU5tOTVqby1QMGdmRmhWY3Z1b3NCSWo1NUNNdW1MS3dqOFEyOTJxaWliaHpJX1FWdkE0VlNwb1l2aHZGZFlBMmFDQ1o3cWpxM3hDY2R0UUVnN2FRcG83MUxtaFE?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 258,
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEV6WTFOSzJsVmxNY2RVTVRxTngyN3dzVlREdzJHeFhOTVVOSldHc0dCYndabm5zWVFzS3lfaGpNLVlxQXNCYXdFdmdScFZSS25JR0hsQVdpU1loNkFxSjhrZnN0ZGlDenFZWkJERlIycjVPUWJjR3dvVHBuYzlzLUkwalhhNzgzMks3ZXFQTXc2WnZZWkFvb2lNWS1icjhZR2ZDZmFrdmFteVJfeU5pUDBad1JYVDBy?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 260,
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNb2dhemw1a203U0VVQ2VWYUlrYzFyT2R6N0tsTWU0ZktyczN3ZktEWlUxTUItb2hJelhlX0s3NFl5ZkRWVVhTZG54Y3VLYVoyQ1o1bjF4UmFKX29YdU9TemxTRUJWYXlaVFMxbTlQNVVhSGo3Mk8wU2ptb1JrNDJRY0k2TTVoZm9KMEVHN3A4Mzc5YTJwcHBCblEtcTVHeDczUUMtRzZEakF6U19aNi1nb210OEd2dw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 266,
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQckMyNXhxT0RSMVRXckoyckRJNDdPbzNuVWtOQV9iMGstcDEzLUFmVW5hQVhWLUY5NXhCTUd5cl9MRWVmcjJGUk5TWm45MkxDb1ZhWmt5Z1VnNkdWcTJXREhQeUMwUkxOc3NJUnYtQlZsM0RjbFdDQ0d5OGRJa3FiRXQ0elJZVElwLU13bk81SUhZVTRfdU9SVXZjdkVPbmJLOWhtaDZSM3U0ZWd4SXVoVHNTaw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 270,
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOVTVOUExFdldHRzREVUV1UUFuSGstY1NGbGdxb3d5NGo0NkVoZnUzWnhlWU16eHEtMXhrai1MOXp6dXh5ODduQV96RU94ZjJ6bVFJWUVBbW16amE0ZTd1YTZ2My1YenNjbFV6UXc0Snk2NGlqWXl0ZkNSblhIQkxBbjBPNU9CTTlOOVBnbVZaVGhHNHJMdEh6NGZ1NnZDcEs3cm9pSFR0ekhFV0RPaWxFOTRuWWFWQ3d2Y0RuNi1ZSEF3a2M?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 293,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM3J0Y1dHeXlINmxTR3FfRlR5dWtOUTYtWGpoRk52Njg1OVQ2ZG1URHFkZ1psWVVlazBRTnQzLWtKUVlnVF82UGVBSWNqS21QbkFKbkdiZTEyaHdUZXFxYktUTUNyS0tYNVVwbkJmYVVqNXdSTW83UXdGR1l5eTlSMmR3eVBXQy1oZGN4RzdNXzBYdEU?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 305,
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPanAwTTRuLXQ0VzAxdXVnd3VfOWZiT3lkODZrNzllVkJMa0xYdDZyWkVaZjRydEhneFprQ0JTeWVhNmU2SS1mUGJsZVZZLW5vTG1OQ05PT2FjRjg4a3A2LXdfNUgxd2RCN0hzR19IRkV5OFE5dTdGOElGQWlCQXlKWDdBNmNHdTBDTTd1R05qaG9LUUw3WWQ5MXcwWjVyRVltMnRuQVBQTUg4S2MySHFoMU9BWWVyQVlZQ1ZMMlp1d1RFV1J5NjRsSUt4M3ZTZTUyYmVjRFZYVFlGV0tZ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 317,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdXlVdWR0N0FqZ1oyUWozZFpHaVMyVWtLcHR4aXdpbGFWcXRTM2J4eHRKUUp3MEdFbHZmZ29ZRlJYSF80NzJ3d2NnT2VWeDdNeTNMUUFpVkoxTmctaHZ3S2Jxa1hjdTlFZ3IwQmJGY3RMUmNqQTJsODJ1bGJqRWdZamNLYVYxYzV3amJ1UG0tVkJDS010N1JRbldvMkE4T3FUVWc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 326,
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNm5Qd1NCbG95bzk0MmI3aTBRdUxmMnVyVEp1TXJvMksyUkxiUFExem80U1JvNEFlUGRRMnJqY3Z5TVkxZ0t3RG5FRmttSVFoLWZhcVl4Rm9oTmpfS1dLZlNRRnBKOXNETS1TZk1CVk4tdjgwd1B6UHBoclEwX2h6S05FRkMxbzhtRGxFZm5GeVpJOFVaZ3JtOV9WeFZ1cEpNQ1lPSW1CQW80Ul9DQzV3Mkx4M2NkNTVvNzlpTmRrNUFfdTNudkxsaUZBOGZ6VHpJbVdVM2VIajlqVnJ5b0EwQTRNZEtadmFJeHc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 329,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUGJKRnB0QnQ2RGRldFhVbDlKVHpuMi0yaXVrU2pqUm1CUUxpbWh0ek94aVNHUTVBOVhwcXZrYUc5YmMtUU5UTjc4OU1DTHl4OXh4cGVNbFNSc3pzZS1BY01GWEFLbE9mWmhabUVOeFhkRVRaWUk1bHV2cC1TU3RNekNFRGI0VTRkSjY3WFNHYjFReGs1SEpad3Jpci1RdGRaNlFaMTRBcGZJOW5ZNGNHX2FFdGl0VlM3RnBkZw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": "http://web.archive.org/web/20260318042935/https://news.google.com/rss/articles/CBMivAFBVV95cUxPUGJKRnB0QnQ2RGRldFhVbDlKVHpuMi0yaXVrU2pqUm1CUUxpbWh0ek94aVNHUTVBOVhwcXZrYUc5YmMtUU5UTjc4OU1DTHl4OXh4cGVNbFNSc3pzZS1BY01GWEFLbE9mWmhabUVOeFhkRVRaWUk1bHV2cC1TU3RNekNFRGI0VTRkSjY3WFNHYjFReGs1SEpad3Jpci1RdGRaNlFaMTRBcGZJOW5ZNGNHX2FFdGl0VlM3RnBkZw?oc=5&hl=en-US&gl=US&ceid=US:en"
+    },
+    {
+      "id": 346,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOXl2eF9RaGlFLTJFbU05bHJOakxCY0d2Z2Y4VldQT003Y1d2amw2YWE5dFpsTGo2NUNpVGFEbjRkS211U0thVndtQWtkVnVlYmMtdHMwTXZtM3NDMXV6bDZCRDdFTlcwdDVsWjh0dm9UT1ZKRnZ6WENLRU4zaTJ5ejJhWnNhaVh4?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 348,
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQcnRCNjZod1BNNFhUVzU4WWJfWW90VnE3VDc5Q08wQjYzTkp6M3ZBa21XQWR3Zk9HN0NBazZvWEUxZ3U2Y0JDNHBveTBZc1FqUG4zWkNEU3diXzdWTTB5NVlOY01jd0twUlYxN0g4VjNrVmNKd0oyVW9oYzFsdlRwR203dWVELVBO?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 366,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWTYtVkR5UnJaNVQ3ZHFiaE1aTjlsSEM3UlczT2xHYW13aS1NVDlqUmRKbXp2emc4RGdWTzVyYXhzT09JQ2V5X0VaemphcEwzbHBnMmNVMTYyT1hrUEd4R1VxZXJuUnF1eE9GdFZYTW0tNE9saUt6eXQ5MHVNbDQ4QnlwOGhUTEFZZTJEM1dIZFljUTVMcm01YjdTMTZMbFFNRWgxcEdCQnJfOUk1OUdfbmEzMHZHRVpIMXc?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 374,
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82UlpvUy1VaVY3eDlGZFlnano4aDB3Zkg2ZUV4WXdKMG1wVVZ3UXY5YUE0Y3pyOTktQmRlTmxRWDY4aUJ2ZWticC0wNzRTS2JxTW9WU1FQRmRRRXhqY0w0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 394,
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tdFZNT0hkYVZWdXQzTlA0cEhSeHFzUXVhZXp4dThuQmVrY1hSeEtJN2tlZzVvbzhuR0hUeWtIRGRteGxRSDM4NWUwXzV2VjhaUm1nY21KYmtJeVNrTURKU2Vodkw?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": "http://web.archive.org/web/20261013064651/https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tdFZNT0hkYVZWdXQzTlA0cEhSeHFzUXVhZXp4dThuQmVrY1hSeEtJN2tlZzVvbzhuR0hUeWtIRGRteGxRSDM4NWUwXzV2VjhaUm1nY21KYmtJeVNrTURKU2Vodkw?oc=5&hl=en-US&gl=US&ceid=US:en"
     },
     {
       "id": 477,
@@ -109,13 +241,13 @@
       "id": 479,
       "url": "https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource",
       "status": 404,
-      "archive_url": "http://web.archive.org/web/20261219152811/https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
+      "archive_url": "http://web.archive.org/web/20261223143327/https://www.fda.gov/science-research/fda-and-super-intelligence/fda-digital-health-and-artificial-intelligence-glossary-educational-resource"
     },
     {
       "id": 487,
       "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence",
       "status": 404,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261220142855/https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence"
     }
   ],
   "blocked": [
