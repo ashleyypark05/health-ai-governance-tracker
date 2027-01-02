@@ -1,7 +1,7 @@
 {
-  "checked_at": "2027-01-01T18:45:31.785994Z",
+  "checked_at": "2027-01-02T17:17:13.861915Z",
   "checked": 556,
-  "migrated": 1,
+  "migrated": 0,
   "broken": [
     {
       "id": 1,
@@ -55,7 +55,7 @@
       "id": 31,
       "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243",
       "status": 403,
-      "archive_url": null
+      "archive_url": "http://web.archive.org/web/20261214044740/https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB243"
     },
     {
       "id": 52,
@@ -92,6 +92,102 @@
       "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices",
       "status": 404,
       "archive_url": "http://web.archive.org/web/20261204214257/https://www.fda.gov/medical-devices/digital-health-center-excellence/artificial-intelligence-enabled-medical-devices"
+    },
+    {
+      "id": 58,
+      "url": "https://healthit.gov/news/2026-interoperability-standards-advisory-reference-edition/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20260816100915/https://healthit.gov/news/2026-interoperability-standards-advisory-reference-edition/"
+    },
+    {
+      "id": 59,
+      "url": "https://healthit.gov/news/enforcement-discretion-notices/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20260905164850/https://healthit.gov/news/enforcement-discretion-notices/"
+    },
+    {
+      "id": 61,
+      "url": "https://healthit.gov/news/tefcas-growing-are-you-in-take-a-look-at-whos-participating-in-tefca-exchange/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20260509170726/https://healthit.gov/news/tefcas-growing-are-you-in-take-a-look-at-whos-participating-in-tefca-exchange/"
+    },
+    {
+      "id": 62,
+      "url": "https://healthit.gov/news/astp-onc-rule-creates-prescription-drug-cost-transparency-eases-administrative-burden-and-speeds-access-to-care/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20260817163537/https://healthit.gov/news/astp-onc-rule-creates-prescription-drug-cost-transparency-eases-administrative-burden-and-speeds-access-to-care/"
+    },
+    {
+      "id": 65,
+      "url": "https://healthit.gov/news/hti-5-press-release/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20260719154303/https://healthit.gov/news/hti-5-press-release/"
+    },
+    {
+      "id": 100,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTFsWk1kSFQ4WFAzYWpjOTl3Wld0SXQtbmdCS2xGRHlkbmR1Vmgtb1ZGeTc0TXV1dHRJZG9maUN4STZQY0tweHNhQnhUUnZCR0dJTFZPWWw3VllVRmpQVk1CdjNzdzRNc29DZ2dxNmlleUwzUTdMX1MzQmxfOENEQldCUjJkVmctd2tiOExoRUJEVWZYT2d1N0lkLTNwak5fV3diNW9VYzQ4Y0lYMFNV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 109,
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmdraE5QbGVPcGpDU08tZjJtajRqQ2Vzb0RKeDFOazNOX0REOUNVdzJjSjdNR3gtbnd4NlA5cDByeTNFSXZDYU93M3pXczV0ZzRJWnZFTTlKNUtpcmxUZnlDalZFSVlhZWNMQ2NsbmlnQ1g1M2pTS3pXS0xBMlFxSFpyVjRETm1oQXFmMV9lSHowblJTYnVfd3hQenA2c2labVhGQzlfb1FEWUZ6SUw3Q2g2T0RjQlk?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 113,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU0NOdmdCZTBBNDJfTXZjYWJkQUVJYWRIV2VybHc5TWhZOF9uZ1FZd2VQamNpcmVoeE9zdWJ0dnRjNXBGWDV0VHFITVFuSG91QVVrZzBoNHZoVnJHblRzTjNyUS02cWJ6TWNrVWNfeVpkeFlVZlBQbS1odFlpbDUtOA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 118,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZFV4VkhPenU5VC1iM196S0xqRkFlbWM3SnNfSmxZdUtiQjlPZEJpbXd3eUM0U0NJUjZ4WXBpbEtjdFphcUlMX3kzdXlIc1RzUU1uMUtGQWFXODl4YTA0eVZld0NjNUt0anFOM3RCRURZUzhneDRaY2hHT2JTaC0zcEpGVlRLdEJSNnczbnBPaUw2SnBlZEVHbA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 131,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNkhyOGR2cjliUnBfOVJ4QmRyTF9kbWI2VkJ1TFp4cXQ4bGRnaFFVdllsTFZpbm8weGRwX25NMmMzTWpsVUlDRnF0OGpTRlR2V3dKR0FmTWd1eUFSUUFTMG5ZOUc0N2NlajFzaVg3U3AwVG0xczJBMUxhcTFLd3hpdUVUWlRuZ2p3Nk45YmJPWFNRMFk1U2hiYVVYWXJTcFBTT3dxS0ptZ0ZvRVl3bkdJ?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 139,
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUTFsWk1kSFQ4WFAzYWpjOTl3Wld0SXQtbmdCS2xGRHlkbmR1Vmgtb1ZGeTc0TXV1dHRJZG9maUN4STZQY0tweHNhQnhUUnZCR0dJTFZPWWw3VllVRmpQVk1CdjNzdzRNc29DZ2dxNmlleUwzUTdMX1MzQmxfOENEQldCUjJkVmctd2tiOExoRUJEVWZYT2d1N0lkLTNwak5fV3diNW9VYzQ4Y0lYMFNV?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 156,
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVTROREhsbkhiR1RwdE4tQmZ4YW5ub2JMdVNBU2tHR29mdk1fdzNoQkxlRnZtLVh1TGx4TmlaZUhaT2QwTFVGR2dkeHNQNWtmcjkyMjNXUER3X3hDWGhkUy1Yd01RV29fczltYXZWdnVmYlJkZWhCd0YtSjllRjJmY25WMHMwckFBOU5n?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 158,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU0NOdmdCZTBBNDJfTXZjYWJkQUVJYWRIV2VybHc5TWhZOF9uZ1FZd2VQamNpcmVoeE9zdWJ0dnRjNXBGWDV0VHFITVFuSG91QVVrZzBoNHZoVnJHblRzTjNyUS02cWJ6TWNrVWNfeVpkeFlVZlBQbS1odFlpbDUtOA?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 183,
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qVVM3bjBGZm9hT3AxVkhOY044MU0zZV9vZFZiZ3owd2VXdHR1NGVqUlMzS3lpbDdJMXlfd1p4R1l6bTlkNVNHUUNRbXZNQi1YN094d3pUd3ZWcEN1cll2X3JwRzlvNXFmeE5IUUo4UkUyZk1XblVMcnFNT3VGQU0?oc=5&hl=en-US&gl=US&ceid=US:en",
+      "status": 429,
+      "archive_url": null
+    },
+    {
+      "id": 382,
+      "url": "https://healthit.gov/news/hhs-announces-2026-leap-in-health-it-awardees-to-accelerate-the-use-of-agentic-ai-in-clinical-care-and-close-gaps-in-laboratory-interoperability/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20261119064000/https://healthit.gov/news/hhs-announces-2026-leap-in-health-it-awardees-to-accelerate-the-use-of-agentic-ai-in-clinical-care-and-close-gaps-in-laboratory-interoperability/"
+    },
+    {
+      "id": 444,
+      "url": "https://healthit.gov/news/hhs-welcomes-the-department-of-veterans-affairs-and-department-of-war-to-the-tefca-network-expanding-secure-timely-health-information-exchange-for-americas-veterans-and-warfighters/",
+      "status": 403,
+      "archive_url": "http://web.archive.org/web/20261111043436/https://healthit.gov/news/hhs-welcomes-the-department-of-veterans-affairs-and-department-of-war-to-the-tefca-network-expanding-secure-timely-health-information-exchange-for-americas-veterans-and-warfighters/"
     },
     {
       "id": 477,
